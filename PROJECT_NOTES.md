@@ -16,5 +16,32 @@ users - 1. platform administrator- manages the overall websites various small bu
  correct payements
  maintanance 
 
+MVP SCOPE -
+MVP – Build first
+Essential
+- User registration and login.
+- Business onboarding.
+- Store creation and customisation.
+- Add, edit and delete products.
+- AI product descriptions.
+- Public storefront.
+- Basic cart and order placement.
+- Order management.
+- Basic dashboard.
+
+
+ ADVANCED SCOPE 
+ Advanced – Build later
+Future scope
+
+- Custom domains.
+- Advanced drag-and-drop website editor.
+- Online payment gateway.
+- WhatsApp integration.
+- Advanced sales prediction.
+- Customer segmentation.
+- Product recommendations.
+- Automated social media marketing.
+
 
  Architecture 
